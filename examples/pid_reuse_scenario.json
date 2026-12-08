@@ -1,0 +1,70 @@
+[
+  {
+    "type": "spawn",
+    "pidfd": 3,
+    "pid": 100,
+    "start_time": 1000
+  },
+  {
+    "type": "exit",
+    "pid": 100,
+    "start_time": 1000,
+    "exit_status": 0
+  },
+  {
+    "type": "waitid_by_pid",
+    "pid": 100,
+    "intended_start_time": 1000
+  },
+  {
+    "type": "spawn",
+    "pidfd": 4,
+    "pid": 100,
+    "start_time": 2000
+  },
+  {
+    "type": "send_signal",
+    "pid": 100,
+    "sig": 0,
+    "intended_start_time": 1000
+  },
+  {
+    "type": "exit",
+    "pid": 100,
+    "start_time": 2000,
+    "exit_status": 1
+  },
+  {
+    "type": "waitid_by_pid",
+    "pid": 100,
+    "intended_start_time": 1000
+  },
+  {
+    "type": "spawn",
+    "pidfd": 5,
+    "pid": 200,
+    "start_time": 3000
+  },
+  {
+    "type": "exit",
+    "pid": 200,
+    "start_time": 3000,
+    "exit_status": 2
+  },
+  {
+    "type": "close_fd",
+    "pidfd": 5
+  },
+  {
+    "type": "spawn",
+    "pidfd": 6,
+    "pid": 300,
+    "start_time": 4000
+  },
+  {
+    "type": "exit",
+    "pid": 300,
+    "start_time": 4000,
+    "exit_status": 0
+  }
+]
